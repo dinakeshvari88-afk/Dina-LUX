@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dina-Lux - Premium stuffed dates, chocolate dates and dried figs for export.">
+<title>Dina-Lux | Luxury Export Products</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Tahoma,sans-serif;background:#f8f6ef;color:#17251e}
+header{background:#092b24;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font: bold 34px Georgia,serif;color:#d4b46a}
+nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
+select{padding:9px;background:#102e27;color:white;border:1px solid #d4b46a;border-radius:5px}
+.hero{background:linear-gradient(120deg,#092b24,#101c35);color:white;text-align:center;padding:100px 20px}
+.hero h1{font-size:clamp(38px,6vw,65px);margin:10px}
+.hero h1 span{color:#d4b46a}
+.hero p{line-height:2;font-size:18px;color:#e5e5dc}
+.btn{display:inline-block;background:#d4b46a;color:#10251d;padding:14px 28px;text-decoration:none;margin:20px;border-radius:4px;font-weight:bold}
+section{padding:75px 7%;text-align:center}
+h2{font-size:34px;color:#123d30}
+.intro{color:#66736b;line-height:2}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px;margin-top:35px}
+.card{background:white;border:1px solid #e6dfce;padding:30px 20px;box-shadow:0 10px 25px #10251d12;border-radius:5px}
+.card .icon{font-size:65px}
+.card h3{color:#123d30}
+.card p{line-height:1.9;color:#68736c}
+.about{background:#e9eee7}
+.about p{max-width:750px;margin:auto;line-height:2.2}
+.contact{background:#092b24;color:white}
+.contact h2{color:#d4b46a}
+.contact p{line-height:2}
+.contact a{color:#d4b46a}
+footer{background:#101c35;color:white;text-align:center;padding:28px;line-height:2}
+footer strong{color:#d4b46a}
+@media(max-width:600px){header{justify-content:center;gap:15px}nav{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Dina-Lux</div>
+<nav>
+<a href="#home" data-fa="خانه" data-en="Home" data-ar="الرئيسية">خانه</a>
+<a href="#products" data-fa="محصولات" data-en="Products" data-ar="المنتجات">محصولات</a>
+<a href="#about" data-fa="درباره ما" data-en="About Us" data-ar="من نحن">درباره ما</a>
+<a href="#contact" data-fa="تماس" data-en="Contact" data-ar="اتصل بنا">تماس</a>
+</nav>
+<select id="language" onchange="changeLanguage(this.value)">
+<option value="fa">فارسی</option>
+<option value="en">English</option>
+<option value="ar">العربية</option>
+</select>
+</header>
+
+<div class="hero" id="home">
+<p style="color:#d4b46a;letter-spacing:4px">PREMIUM QUALITY · GLOBAL EXPORT</p>
+<h1 data-fa="طعم اصالت، <span>در بسته‌بندی لوکس</span>" data-en="A Taste of Tradition, <span>Wrapped in Luxury</span>" data-ar="مذاق الأصالة، <span>في تغليف فاخر</span>">طعم اصالت، <span>در بسته‌بندی لوکس</span></h1>
+<p data-fa="خرمای مغزدار با روکش شکلات و انجیر خشک ممتاز، آماده برای بازارهای جهانی." data-en="Chocolate-coated stuffed dates and premium dried figs, prepared for global markets." data-ar="تمر محشو بالمكسرات ومغطى بالشوكولاتة وتين مجفف فاخر للأسواق العالمية.">خرمای مغزدار با روکش شکلات و انجیر خشک ممتاز، آماده برای بازارهای جهانی.</p>
+<a class="btn" href="#products" data-fa="مشاهده محصولات" data-en="Explore Products" data-ar="استكشف المنتجات">مشاهده محصولات</a>
+</div>
+
+<section id="products">
+<h2 data-fa="محصولات Dina-Lux" data-en="Dina-Lux Products" data-ar="منتجات Dina-Lux">محصولات Dina-Lux</h2>
+<p class="intro" data-fa="انتخابی ممتاز از محصولات طبیعی در بسته‌بندی لوکس." data-en="A premium selection of natural products in luxury packaging." data-ar="تشكيلة مميزة من المنتجات الطبيعية في عبوات فاخرة.">انتخابی ممتاز از محصولات طبیعی در بسته‌بندی لوکس.</p>
+<div class="products">
+<div class="card">
+<div class="icon">🍫</div>
+<h3 data-fa="خرمای مغزدار با روکش شکلات" data-en="Chocolate-Coated Stuffed Dates" data-ar="تمر محشو ومغطى بالشوكولاتة">خرمای مغزدار با روکش شکلات</h3>
+<p data-fa="خرمای منتخب با مغزجات مرغوب و پوشش شکلاتی در بسته‌بندی لوکس." data-en="Selected dates filled with quality nuts and coated with chocolate in luxury packaging." data-ar="تمر مختار محشو بمكسرات عالية الجودة ومغطى بالشوكولاتة في عبوات فاخرة.">خرمای منتخب با مغزجات مرغوب و پوشش شکلاتی در بسته‌بندی لوکس.</p>
+</div>
+<div class="card">
+<div class="icon">🌰</div>
+<h3 data-fa="خرمای مغزدار" data-en="Stuffed Dates" data-ar="تمر محشو بالمكسرات">خرمای مغزدار</h3>
+<p data-fa="خرمای باکیفیت با مغزجات منتخب، مناسب بازارهای صادراتی." data-en="Quality dates filled with selected nuts for export markets." data-ar="تمر عالي الجودة محشو بمكسرات مختارة للأسواق التصديرية.">خرمای باکیفیت با مغزجات منتخب، مناسب بازارهای صادراتی.</p>
+</div>
+<div class="card">
+<div class="icon">✨</div>
+<h3 data-fa="انجیر خشک ممتاز" data-en="Premium Dried Figs" data-ar="تين مجفف فاخر">انجیر خشک ممتاز</h3>
+<p data-fa="انجیر خشک باکیفیت در بسته‌بندی شکیل و صادراتی." data-en="Premium dried figs in elegant export packaging." data-ar="تين مجفف فاخر في عبوات أنيقة مخصصة للتصدير.">انجیر خشک باکیفیت در بسته‌بندی شکیل و صادراتی.</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2 data-fa="درباره شرکت" data-en="About Us" data-ar="من نحن">درباره شرکت</h2>
+<p data-fa="Dina-Lux برند صادراتی شرکت دینا کشوری است. هدف ما ارائه محصولات غذایی ممتاز شامل خرمای مغزدار، خرمای شکلاتی و انجیر خشک با کیفیت بالا و بسته‌بندی لوکس برای بازارهای بین‌المللی است." data-en="Dina-Lux is the export brand of Dina Keshvari Company. We offer premium stuffed dates, chocolate dates and dried figs in elegant packaging for international markets." data-ar="Dina-Lux هي العلامة التجارية التصديرية لشركة دينا كشوري. نقدم التمر المحشو والتمر بالشوكولاتة والتين المجفف بجودة ممتازة وتغليف فاخر للأسواق الدولية.">Dina-Lux برند صادراتی شرکت دینا کشوری است. هدف ما ارائه محصولات غذایی ممتاز شامل خرمای مغزدار، خرمای شکلاتی و انجیر خشک با کیفیت بالا و بسته‌بندی لوکس برای بازارهای بین‌المللی است.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2 data-fa="ارتباط با ما" data-en="Contact Us" data-ar="اتصل بنا">ارتباط با ما</h2>
+<p data-fa="برای همکاری‌های صادراتی با ما در ارتباط باشید." data-en="Contact us for export cooperation and product inquiries." data-ar="تواصلوا معنا للاستفسار عن المنتجات وفرص التعاون في التصدير.">برای همکاری‌های صادراتی با ما در ارتباط باشید.</p>
+<a class="btn" href="https://wa.me/989945133444">WhatsApp: 09945133444</a>
+<p>Email: dinakeshvari88@gmail.co</p>
+</section>
+
+<footer>
+<strong>Dina-Lux</strong><br>
+<span data-fa="شرکت صادراتی دینا کشوری" data-en="Dina Keshvari Export Company" data-ar="شركة دينا كشوري للتصدير">شرکت صادراتی دینا کشوری</span><br>
+© 2026 Dina-Lux
+</footer>
+
+<script>
+function changeLanguage(lang){
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="en"?"ltr":"rtl";
+document.querySelectorAll("[data-"+lang+"]").forEach(el=>{
+el.innerHTML=el.getAttribute("data-"+lang);
+});
+localStorage.setItem("dina-language",lang);
+}
+const saved=localStorage.getItem("dina-language");
+if(saved){document.getElementById("language").value=saved;changeLanguage(saved);}
+else{
+let browser=navigator.language.toLowerCase();
+let lang=browser.startsWith("ar")?"ar":browser.startsWith("en")?"en":"fa";
+document.getElementById("language").value=lang;
+changeLanguage(lang);
+}
+</script>
+</body>
+</html>
